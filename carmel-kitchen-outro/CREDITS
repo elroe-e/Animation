@@ -1,0 +1,18 @@
+Carmel Kitchen — 3-second outro
+
+Picture: drawn entirely in code (Canvas 2D). Logo, title card and animation made for Carmel Kitchen.
+Drawing engine: engine/deco.js and engine/type.js, adapted from the Art Deco style of the
+  Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar), MIT License.
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/):
+  Limelight — Copyright (c) 2011 Sorkin Type Co
+  Josefin Sans — Copyright 2010 The Josefin Sans Project Authors
+  Poiret One — Copyright 2011 The Poiret One Project Authors
+  (Poiret One is loaded by the page but not visible in this cut)
+
+Music samples (CC0 1.0):
+  VS Chamber Orchestra: Community Edition (Versilian Studios) — muted trumpet, horn, trombone, tuba,
+    double bass, timpani
+  Versilian Community Sample Library (Versilian Studios) — harp, hand chimes, glockenspiel, vibraphone
+Sound effects: synthesised procedurally (Lemo-Opuscar core/audio/sfx.py, MIT License).
+Mastering: ffmpeg (loudness −14 LUFS).
