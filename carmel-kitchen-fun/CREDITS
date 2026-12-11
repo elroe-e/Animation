@@ -1,0 +1,12 @@
+Carmel Kitchen — 5-second outro (Rhythm Game Show style)
+
+Picture: drawn entirely in code (Canvas 2D). Characters, logo and animation made for Carmel Kitchen.
+Style guide: Lemo-Opuscar library, "Rhythm Game Show" (github.com/lemomo-ai/lemo-opuscar).
+
+Font (SIL Open Font License 1.1, licence text in fonts/):
+  Fredoka — Copyright 2016 The Fredoka Project Authors
+
+Music and sound effects: fully synthesised (no samples, no recordings).
+  audio/synth_lib.py is adapted from the Lemo-Opuscar game-show demo's synth_lib.py and music.py
+  (MIT License, Copyright 2026 Lemomo).
+Mastering: ffmpeg (loudness −14 LUFS).
